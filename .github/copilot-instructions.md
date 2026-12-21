@@ -2,7 +2,7 @@
 
 ## Architecture
 
-.NET 10 Aspire web application for CraftPledge — a certification brand for human-made work.
+.NET 11 Aspire web application for CraftPledge — a certification brand for human-made work.
 
 - `MX.CraftPledge.AppHost` - Aspire orchestration host; registers the web project as `"web"`.
 - `MX.CraftPledge.ServiceDefaults` - `AddServiceDefaults()`/`MapDefaultEndpoints()` configure OpenTelemetry, health checks (`/health/live`, `/health/ready`), service discovery, HTTP resilience.
@@ -14,7 +14,7 @@
 - **Single controller**: brochure pages live in `HomeController` (Index, Manifesto, Tiers, OurStory, ForCreators, ForConsumers, Faq, Privacy). `HealthController` exposes `GET /api/health/live` and `GET /api/health/ready`. `BlogController` handles blog index and post pages.
 - **Blog**: static `.cshtml` views in `Views/Blog/` with metadata in `Models/BlogPost.cs`. Follow `.github/instructions/blog-authoring.instructions.md` when creating or editing posts.
 - **Vendored assets**: `wwwroot/lib` is third-party/vendored — don't hand-edit; update via the vendoring source instead.
-- All projects target .NET 10, file-scoped namespaces, nullable reference types, implicit usings. No external NuGet packages in the Web project beyond the ServiceDefaults project reference.
+- All projects target .NET 11, file-scoped namespaces, nullable reference types, implicit usings. No external NuGet packages in the Web project beyond the ServiceDefaults project reference.
 
 ## Build and Test
 
@@ -25,7 +25,7 @@
 ## Infrastructure
 
 Terraform under `terraform/`, per-environment configs in `backends/` and `tfvars/`:
-- Azure Linux Web App (.NET 10.0), Application Insights, and DNS records. Development owns a B1 App Service Plan; production uses the shared `platform-hosting` plan.
+- Azure Linux Web App (.NET 11.0), Application Insights, and DNS records. Development owns a B1 App Service Plan; production uses the shared `platform-hosting` plan.
 - CLI compatibility and provider bounds are authoritative in `terraform/providers.tf`; use the committed root CLI pin and provider lock for exact selections.
 - Remote state dependencies: `platform-monitoring` (Log Analytics workspace) in both environments; `platform-hosting` (App Service Plan) in production only.
 - Health check endpoint: `/api/health/live`.
