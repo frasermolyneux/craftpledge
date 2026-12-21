@@ -1,6 +1,6 @@
 # AGENTS.md — craftpledge
 
-.NET 10 Aspire brochure site for CraftPledge: ASP.NET Core MVC front end plus Aspire AppHost/ServiceDefaults, Terraform-managed Azure hosting, and a static blog under `Views/Blog`.
+.NET 11 Aspire brochure site for CraftPledge: ASP.NET Core MVC front end plus Aspire AppHost/ServiceDefaults, Terraform-managed Azure hosting, and a static blog under `Views/Blog`.
 
 This is the portable execution brief for agents running without the local VS Code multi-root workspace context. `.github/copilot-instructions.md` is the authoritative source for project orientation, patterns, and CI/CD — read it first. Use `.github/instructions/blog-authoring.instructions.md` when creating or editing blog posts.
 
