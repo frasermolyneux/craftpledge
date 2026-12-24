@@ -3,6 +3,7 @@
   <ItemGroup>
     <ProjectReference Include="..\MX.CraftPledge.Web\MX.CraftPledge.Web.csproj" />
     <PackageReference Include="MessagePack" Version="4.1.1" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <PropertyGroup>
