@@ -4,6 +4,8 @@
 
 This is the portable execution brief for agents running without the local VS Code multi-root workspace context. `.github/copilot-instructions.md` is the authoritative source for project orientation, patterns, and CI/CD — read it first. Use `.github/instructions/blog-authoring.instructions.md` when creating or editing blog posts.
 
+Follow the shared [delivery workflow](https://github.com/frasermolyneux/.github/blob/main/docs/delivery-workflow.md). Repository-specific requirements are listed below.
+
 ## Build, test, format
 
 ```pwsh
